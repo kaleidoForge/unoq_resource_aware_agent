@@ -1,0 +1,4 @@
+psutil>=5.9.0
+# Optional for local GGUF small language model inference on UNO Q Linux:
+# llama-cpp-python>=0.3.0
+

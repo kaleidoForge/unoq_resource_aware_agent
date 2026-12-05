@@ -1,0 +1,5 @@
+name: "Resource-Aware Edge Agent"
+description: "Tiered Edge AI and local bounded agent on Arduino UNO Q (STM32 MCU prefilter + lightweight classifier + resource-aware local SLM agent)"
+bricks:
+  - arduino:llm: {}
+
